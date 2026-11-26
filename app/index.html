@@ -3,222 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Japan by Numbers — National Statistics</title>
-<meta name="description" content="Japan's national statistics in one place: population, economy, health, education and regions, with real figures, charts and working tools.">
-<link rel="stylesheet" href="style.css">
+<title>Canada by Numbers — National Statistics</title>
+<meta name="description" content="Canada by Numbers: population, economy, health, education and regions — real figures from the World Bank, Statistics Canada and the OECD, in one offline site.">
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
-<header class="masthead">
-  <div class="masthead-inner">
-    <div class="brand">
-      <span class="brand-mark" aria-hidden="true">日</span>
-      <h1>Japan by Numbers</h1>
-      <p class="tagline">The national statistics portal — figures, charts and tools for one country</p>
-    </div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">CA</span>
+      <span class="brand-text"><strong>Canada by Numbers</strong><em>National statistics, plainly told</em></span>
+    </a>
     <nav class="main-nav" aria-label="Sections">
-      <a class="nav-link active" data-section="overview" href="#overview">Overview</a>
-      <a class="nav-link" data-section="population" href="#population">Population</a>
-      <a class="nav-link" data-section="economy" href="#economy">Economy</a>
-      <a class="nav-link" data-section="health" href="#health">Health</a>
-      <a class="nav-link" data-section="education" href="#education">Education</a>
-      <a class="nav-link" data-section="regions" href="#regions">Regions</a>
-      <a class="nav-link" data-section="tools" href="#tools">Tools</a>
+      <a href="#/" data-nav="overview">Overview</a>
+      <a href="#/population" data-nav="population">Population</a>
+      <a href="#/economy" data-nav="economy">Economy</a>
+      <a href="#/health" data-nav="health">Health</a>
+      <a href="#/education" data-nav="education">Education</a>
+      <a href="#/regions" data-nav="regions">Regions</a>
+      <a href="#/about" data-nav="about">Sources</a>
     </nav>
   </div>
 </header>
 
-<main>
-  <!-- OVERVIEW -->
-  <section class="page-section" id="page-overview">
-    <h2>Japan at a glance</h2>
-    <p class="lede">One page of the numbers that define Japan today: how many people live here, what the economy produces, how long people live and how they learn. Every figure names its source and year — start here, then dig into a section.</p>
-    <div class="fact-grid" id="fact-grid"></div>
-    <div class="card">
-      <h3>Why Japan's numbers matter</h3>
-      <p>Japan is the world's fourth-largest economy and its most aged large society: nearly three in ten residents are 65 or older, and the population has fallen every year since its 2008 peak of 128.08 million. At the same time it has the world's longest life expectancy (84.0 years in 2023) and one of the lowest unemployment rates among major economies (2.5% in 2024). This site puts those facts side by side so you can see the whole picture, not just one headline.</p>
-      <p><a href="#population">Explore the population story →</a> · <a href="#economy">See the economy →</a> · <a href="#regions">Compare prefectures →</a></p>
-    </div>
-    <div class="note-box"><strong>How to read this site.</strong> Figures are the latest published values available in November 2026. Where a figure comes from a survey or estimate, the source line under each chart says so. Nothing here is fetched from the internet — the whole site runs from the files on this page.</div>
-  </section>
-
-  <!-- POPULATION -->
-  <section class="page-section" id="page-population" hidden>
-    <h2>Population</h2>
-    <p class="lede">Japan's population peaked in 2008 and has shrunk every year since. Births fell to a record low of 720,988 in 2024, while the fertility rate dropped to 1.15 — the lowest ever recorded.</p>
-    <div class="kpi-row">
-      <div class="kpi"><div class="kpi-label">Population, 2024</div><div class="kpi-value">123.97m</div><div class="kpi-note">Statistics Bureau of Japan, 1 Oct 2024 estimate</div></div>
-      <div class="kpi"><div class="kpi-label">Change since peak (2008)</div><div class="kpi-value">−4.11m</div><div class="kpi-note">Peak: 128.08 million in 2008</div></div>
-      <div class="kpi"><div class="kpi-label">Median age</div><div class="kpi-value">49.9</div><div class="kpi-note">Years, 2024 — among the highest in the world</div></div>
-    </div>
-    <div class="card">
-      <h3>Population trend, 1950–2024</h3>
-      <div class="btn-row" id="pop-range" role="group" aria-label="Year range">
-        <button type="button" data-range="all" class="on">1950–2024</button>
-        <button type="button" data-range="postwar">1950–1990 (growth)</button>
-        <button type="button" data-range="recent">2000–2024 (decline)</button>
-      </div>
-      <div class="chart-box" id="pop-chart"></div>
-      <p class="source">Source: Statistics Bureau of Japan, population estimates and censuses. Values in millions.</p>
-    </div>
-    <div class="card">
-      <h3>An ageing society</h3>
-      <div class="btn-row" id="age-toggle" role="group" aria-label="Compare year">
-        <button type="button" data-year="2024" class="on">2024</button>
-        <button type="button" data-year="2000">2000</button>
-      </div>
-      <div class="donut-wrap">
-        <div class="chart-box" id="age-donut"></div>
-        <ul class="legend" id="age-legend"></ul>
-      </div>
-      <p>In 2000, 17.4% of Japan was 65 or older. By 2024 that share was 29.3% — almost one person in three — while children under 15 fell to 11.2%.</p>
-      <p class="source">Source: Statistics Bureau of Japan, population estimates.</p>
-    </div>
-  </section>
-
-  <!-- ECONOMY -->
-  <section class="page-section" id="page-economy" hidden>
-    <h2>Economy</h2>
-    <p class="lede">Japan's nominal GDP was ¥609 trillion (about $4.03 trillion) in 2024, the world's fourth largest. Real GDP shrank 0.1% in 2024 after the yen's weakness lifted the nominal figure.</p>
-    <div class="kpi-row">
-      <div class="kpi"><div class="kpi-label">GDP, nominal, 2024</div><div class="kpi-value">¥609tn</div><div class="kpi-note">Cabinet Office, national accounts</div></div>
-      <div class="kpi"><div class="kpi-label">GDP per person</div><div class="kpi-value">$32,500</div><div class="kpi-note">IMF World Economic Outlook, Oct 2024</div></div>
-      <div class="kpi"><div class="kpi-label">Unemployment</div><div class="kpi-value">2.5%</div><div class="kpi-note">Labour Force Survey, 2024</div></div>
-      <div class="kpi"><div class="kpi-label">Consumer inflation</div><div class="kpi-value">2.7%</div><div class="kpi-note">Consumer Price Index, 2024</div></div>
-    </div>
-    <div class="card">
-      <h3>Nominal GDP, 2015–2024</h3>
-      <div class="chart-box" id="gdp-chart"></div>
-      <p class="source">Source: Cabinet Office, national accounts. The 2020 dip is the COVID-19 recession; the 2023–2024 rise is largely price and exchange-rate effects.</p>
-    </div>
-    <div class="two-col">
-      <div class="card">
-        <h3>What the economy makes</h3>
-        <div id="sector-chart"></div>
-        <p class="source">Source: Cabinet Office, share of gross value added, 2024 (rounded).</p>
-      </div>
-      <div class="card">
-        <h3>Top exports</h3>
-        <div id="export-chart"></div>
-        <p class="source">Source: Ministry of Finance, trade statistics 2024. Total exports: ¥107.9 trillion.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- HEALTH -->
-  <section class="page-section" id="page-health" hidden>
-    <h2>Health</h2>
-    <p class="lede">Japan has the longest life expectancy in the world — 84.0 years overall in 2023 — and one of the lowest infant mortality rates, at 1.8 deaths per 1,000 live births.</p>
-    <div class="kpi-row">
-      <div class="kpi"><div class="kpi-label">Life expectancy</div><div class="kpi-value">84.0 yrs</div><div class="kpi-note">Women 87.1 · Men 81.1 (MHLW life tables, 2023)</div></div>
-      <div class="kpi"><div class="kpi-label">Doctors</div><div class="kpi-value">2.6</div><div class="kpi-note">Per 1,000 people, 2022 (OECD)</div></div>
-      <div class="kpi"><div class="kpi-label">Hospital beds</div><div class="kpi-value">12.6</div><div class="kpi-note">Per 1,000 people, 2022 (OECD)</div></div>
-      <div class="kpi"><div class="kpi-label">Health spending</div><div class="kpi-value">11.5%</div><div class="kpi-note">Of GDP, 2023 (OECD)</div></div>
-    </div>
-    <div class="card">
-      <h3>Leading causes of death</h3>
-      <div id="cause-chart"></div>
-      <p class="source">Source: Ministry of Health, Labour and Welfare, vital statistics 2024 (shares of all deaths, rounded).</p>
-      <p>Cancer accounts for more than a quarter of all deaths, followed by heart disease at 14.9%. Japan's universal health insurance, in place since 1961, covers every resident.</p>
-    </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section class="page-section" id="page-education" hidden>
-    <h2>Education</h2>
-    <p class="lede">Schooling is compulsory through lower secondary school, enrolment is effectively universal, and 65% of 25–34-year-olds hold a tertiary qualification — one of the highest rates in the OECD.</p>
-    <div class="kpi-row">
-      <div class="kpi"><div class="kpi-label">Universities</div><div class="kpi-value">810</div><div class="kpi-note">MEXT, 2024</div></div>
-      <div class="kpi"><div class="kpi-label">University students</div><div class="kpi-value">2.95m</div><div class="kpi-note">MEXT School Basic Survey, 2024</div></div>
-      <div class="kpi"><div class="kpi-label">Tertiary attainment, 25–34</div><div class="kpi-value">65%</div><div class="kpi-note">OECD Education at a Glance 2024</div></div>
-    </div>
-    <div class="two-col">
-      <div class="card">
-        <h3>Enrolment by level</h3>
-        <div id="enrol-chart"></div>
-        <p class="source">Source: MEXT School Basic Survey 2024. Upper-secondary enrolment 98.8%; about 60% go on to university or college.</p>
-      </div>
-      <div class="card">
-        <h3>PISA 2022 — mathematics</h3>
-        <div id="pisa"></div>
-        <p class="source">Source: OECD PISA 2022. Japan ranked among the top performers in mathematics (536) and science (547).</p>
-      </div>
-    </div>
-    <div class="card">
-      <h3>What students study</h3>
-      <p>Japan spends 3.2% of GDP on education (OECD, 2022), below the OECD average of about 4.9%, yet its 15-year-olds score well above average in mathematics, reading and science. The school year starts in April, and the university entrance season in January–March is a national event.</p>
-    </div>
-  </section>
-
-  <!-- REGIONS -->
-  <section class="page-section" id="page-regions" hidden>
-    <h2>Regions — the prefectures</h2>
-    <p class="lede">Japan has 47 prefectures. Tokyo alone holds 14.18 million people — more than one in nine residents — while Hokkaido, the largest by area, has just 61 people per square kilometre.</p>
-    <div class="card">
-      <h3>Prefecture explorer</h3>
-      <div class="controls">
-        <input type="search" id="pref-search" placeholder="Search a prefecture or capital…" aria-label="Search prefectures">
-        <select id="pref-region" aria-label="Filter by region">
-          <option value="all">All regions</option>
-          <option value="Kanto">Kanto</option>
-          <option value="Kansai">Kansai</option>
-          <option value="Chubu">Chubu</option>
-          <option value="Chugoku">Chugoku</option>
-          <option value="Kyushu">Kyushu</option>
-          <option value="Hokkaido">Hokkaido</option>
-        </select>
-      </div>
-      <p id="pref-count" aria-live="polite"></p>
-      <table id="pref-table">
-        <thead><tr>
-          <th data-sort="name">Prefecture</th><th data-sort="region">Region</th><th data-sort="capital">Capital</th>
-          <th data-sort="pop" class="num">Pop. (m)</th><th data-sort="area" class="num">Area (km²)</th><th data-sort="density" class="num">Density /km²</th>
-        </tr></thead>
-        <tbody id="pref-rows"></tbody>
-      </table>
-      <p class="source">Source: Statistics Bureau of Japan, population estimates 2024; Geospatial Information Authority of Japan for areas. Tap any column heading to sort. Showing the 12 largest prefectures.</p>
-    </div>
-  </section>
-
-  <!-- TOOLS -->
-  <section class="page-section" id="page-tools" hidden>
-    <h2>Tools</h2>
-    <p class="lede">Two small calculators built on the figures above — no data leaves your browser.</p>
-    <div class="card">
-      <h3>Yen converter — put an amount in context</h3>
-      <div class="tool-row">
-        <label for="yen-amount">Amount (¥)</label>
-        <input type="number" id="yen-amount" value="1000000" min="0" step="1000">
-        <label for="yen-rate">Yen per US$</label>
-        <input type="number" id="yen-rate" value="150" min="1" step="1">
-        <button type="button" class="tool-btn" id="yen-convert">Convert</button>
-      </div>
-      <p class="result" id="yen-result">Press Convert to see the dollar value, the share of Japan's 2024 GDP and the amount per person.</p>
-      <p class="source">GDP reference: ¥609 trillion, Cabinet Office 2024. Population reference: 123.97 million, Statistics Bureau of Japan 2024.</p>
-    </div>
-    <div class="card">
-      <h3>Compare two prefectures</h3>
-      <div class="tool-row">
-        <select id="cmp-a" aria-label="First prefecture"></select>
-        <button type="button" class="tool-btn" id="cmp-swap">⇄ Swap</button>
-        <select id="cmp-b" aria-label="Second prefecture"></select>
-      </div>
-      <div id="cmp-result"></div>
-      <p class="source">Source: Statistics Bureau of Japan, population estimates 2024.</p>
-    </div>
-    <div class="card">
-      <h3>Download the figures</h3>
-      <p>Every number on this site is listed with its source and year in the section where it appears. The headline figures are: population 123.97m (2024), GDP ¥609tn (2024), life expectancy 84.0 years (2023), fertility 1.15 (2024), unemployment 2.5% (2024).</p>
-    </div>
-  </section>
-</main>
+<main class="wrap" id="view" aria-live="polite"></main>
 
 <footer class="site-footer">
-  <nav aria-label="Footer">
-    <a href="#overview">Overview</a><a href="#population">Population</a><a href="#economy">Economy</a>
-    <a href="#health">Health</a><a href="#education">Education</a><a href="#regions">Regions</a><a href="#tools">Tools</a>
-  </nav>
-  <p>Japan by Numbers — an original statistics site built for the make.fun national statistics bounty. Figures: Statistics Bureau of Japan, Cabinet Office, Ministry of Health, Labour and Welfare, MEXT, Ministry of Finance, IMF and OECD, as cited beside each figure. Updated November 2026. This site works entirely offline from its own files.</p>
+  <div class="wrap">
+    <p><strong>Canada by Numbers.</strong> Figures are rounded published values for 2015–2024.
+    Sources: World Bank World Development Indicators, Statistics Canada, UNECE and OECD.
+    See <a href="#/about">Sources &amp; methods</a> for the full list.</p>
+    <p class="fine">An original site built for the make.fun “best national statistics site” bounty.
+    It runs entirely offline from its own files — no network requests, no tracking.
+    Figures updated November 2026.</p>
+  </div>
 </footer>
-<script type="module" src="main.js"></script>
+
+<script type="module" src="./main.js"></script>
 </body>
 </html>
